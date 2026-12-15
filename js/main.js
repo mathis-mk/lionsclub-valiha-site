@@ -5,8 +5,6 @@
     { href: 'qui-sommes-nous.html', label: 'Qui sommes-nous' },
     { href: 'oeuvres.html', label: 'Nos œuvres' },
     { href: 'actualites.html', label: 'Actualités' },
-    { href: 'agenda.html', label: 'Agenda' },
-    { href: 'membres.html', label: 'Membres' },
     { href: 'contact-dons.html', label: 'Contact et dons' }
   ];
 
@@ -190,7 +188,7 @@
       }
       if (page === 'oeuvres.html') rendreOeuvres(oeuvres);
       if (page === 'actualites.html') rendreArticles(articles);
-      if (page === 'membres.html') rendreMembres(membres);
+      if (page === 'qui-sommes-nous.html') rendreMembres(membres);
       activerEffets();
     }).catch(function () {
       var zone = document.getElementById('contenu');
