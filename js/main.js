@@ -7,7 +7,6 @@
     { href: 'actualites.html', label: 'Actualités' },
     { href: 'agenda.html', label: 'Agenda' },
     { href: 'membres.html', label: 'Membres' },
-    { href: 'temoignages.html', label: 'Témoignages' },
     { href: 'contact-dons.html', label: 'Contact et dons' }
   ];
 
@@ -187,11 +186,11 @@
         rendreChiffres(club);
         rendreOeuvres(oeuvres, 3);
         rendreArticles(articles, 3);
+        rendreTemoignages(temoignages);
       }
       if (page === 'oeuvres.html') rendreOeuvres(oeuvres);
       if (page === 'actualites.html') rendreArticles(articles);
       if (page === 'membres.html') rendreMembres(membres);
-      if (page === 'temoignages.html') rendreTemoignages(temoignages);
       activerEffets();
     }).catch(function () {
       var zone = document.getElementById('contenu');
