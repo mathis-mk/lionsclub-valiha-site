@@ -1,8 +1,8 @@
 # Configuration de l'espace admin (Decap CMS). Ne modifiez pas ce fichier sans aide.
 backend:
   name: github
-  repo: [COMPTE_GITHUB/lionsclub-valiha-site]
-  branch: main
+  repo: mathis-mk/lionsclub-valiha-site
+  branch: premier-jet-site
   base_url: [URL_DU_SERVICE_D_AUTHENTIFICATION]
   auth_endpoint: auth
 
@@ -12,81 +12,86 @@ public_folder: "/images/uploads"
 locale: fr
 
 collections:
-  - name: "club"
-    label: "Informations du club"
-    file: "data/club.json"
-    fields:
-      - { label: "Nom du club", name: "nom", widget: "string" }
-      - { label: "Date de création (texte)", name: "creation", widget: "string" }
-      - { label: "Devise Lions", name: "devise", widget: "string" }
-      - { label: "Slogan", name: "slogan", widget: "string" }
-      - { label: "E-mail du club", name: "email", widget: "string" }
-      - { label: "Numéro MVola (publié seulement après validation)", name: "mvola", widget: "string" }
-      - { label: "Nom du trésorier", name: "tresorier", widget: "string" }
-      - label: "Trois chiffres clés"
-        name: "chiffres"
-        widget: "list"
+  - name: "pages"
+    label: "Contenus du site"
+    files:
+      - name: "club"
+        label: "Informations du club"
+        file: "data/club.json"
         fields:
-          - { label: "Chiffre", name: "valeur", widget: "string" }
-          - { label: "Ce qu'il représente", name: "libelle", widget: "string" }
-      - { label: "Lien du Google Agenda public (intégration)", name: "agenda_url", widget: "string" }
-      - { label: "Lien du formulaire de promesse de don (Tally)", name: "tally_url", widget: "string" }
+          - { label: "Nom du club", name: "nom", widget: "string" }
+          - { label: "Date de création administrative (texte)", name: "creation", widget: "string" }
+          - { label: "Date de remise de la charte (texte)", name: "charte", widget: "string" }
+          - { label: "Assemblée générale (texte)", name: "assemblee", widget: "string" }
+          - { label: "Devise Lions", name: "devise", widget: "string" }
+          - { label: "Slogan", name: "slogan", widget: "string" }
+          - { label: "E-mail du club", name: "email", widget: "string" }
+          - { label: "Numéro MVola (publié seulement après validation)", name: "mvola", widget: "string" }
+          - { label: "Nom du trésorier", name: "tresorier", widget: "string" }
+          - label: "Trois chiffres clés"
+            name: "chiffres"
+            widget: "list"
+            fields:
+              - { label: "Chiffre", name: "valeur", widget: "string" }
+              - { label: "Ce qu'il représente", name: "libelle", widget: "string" }
+          - { label: "Lien du Google Agenda public (intégration)", name: "agenda_url", widget: "string" }
+          - { label: "Lien du formulaire de promesse de don (Tally)", name: "tally_url", widget: "string" }
 
-  - name: "oeuvres"
-    label: "Nos œuvres"
-    file: "data/oeuvres.json"
-    fields:
-      - label: "Œuvres"
-        name: "oeuvres"
-        widget: "list"
-        summary: "{{fields.titre}}"
+      - name: "oeuvres"
+        label: "Nos œuvres"
+        file: "data/oeuvres.json"
         fields:
-          - { label: "Titre", name: "titre", widget: "string" }
-          - { label: "Statut", name: "statut", widget: "select", options: ["En cours", "Terminée"], default: "En cours" }
-          - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
-          - { label: "Lieu", name: "lieu", widget: "string" }
-          - { label: "Résumé (bénéficiaires, chiffres, partenaires)", name: "resume", widget: "text" }
-          - { label: "Photo", name: "photo", widget: "image", required: false }
-          - { label: "Texte alternatif de la photo", name: "alt", widget: "string" }
+          - label: "Œuvres"
+            name: "oeuvres"
+            widget: "list"
+            summary: "{{fields.titre}}"
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Statut", name: "statut", widget: "select", options: ["En cours", "Terminée"], default: "En cours" }
+              - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Lieu", name: "lieu", widget: "string" }
+              - { label: "Résumé (bénéficiaires, chiffres, partenaires)", name: "resume", widget: "text" }
+              - { label: "Photo", name: "photo", widget: "image", required: false }
+              - { label: "Texte alternatif de la photo", name: "alt", widget: "string" }
 
-  - name: "articles"
-    label: "Actualités"
-    file: "data/articles.json"
-    fields:
-      - label: "Articles"
-        name: "articles"
-        widget: "list"
-        summary: "{{fields.titre}}"
+      - name: "articles"
+        label: "Actualités"
+        file: "data/articles.json"
         fields:
-          - { label: "Titre", name: "titre", widget: "string" }
-          - { label: "Date de publication", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
-          - { label: "Résumé", name: "resume", widget: "text" }
-          - { label: "Photo de couverture", name: "image", widget: "image", required: false }
-          - { label: "Texte alternatif de la photo", name: "alt", widget: "string", required: false }
+          - label: "Articles"
+            name: "articles"
+            widget: "list"
+            summary: "{{fields.titre}}"
+            fields:
+              - { label: "Titre", name: "titre", widget: "string" }
+              - { label: "Date de publication", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Résumé", name: "resume", widget: "text" }
+              - { label: "Photo de couverture", name: "image", widget: "image", required: false }
+              - { label: "Texte alternatif de la photo", name: "alt", widget: "string", required: false }
 
-  - name: "membres"
-    label: "Membres"
-    file: "data/membres.json"
-    fields:
-      - label: "Membres"
-        name: "membres"
-        widget: "list"
-        summary: "{{fields.nom}}"
+      - name: "membres"
+        label: "Membres"
+        file: "data/membres.json"
         fields:
-          - { label: "Nom", name: "nom", widget: "string" }
-          - { label: "Rôle", name: "role", widget: "string" }
-          - { label: "Une phrase", name: "phrase", widget: "string" }
-          - { label: "Photo", name: "photo", widget: "image", required: false }
+          - label: "Membres"
+            name: "membres"
+            widget: "list"
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: "Nom", name: "nom", widget: "string" }
+              - { label: "Rôle", name: "role", widget: "string" }
+              - { label: "Une phrase", name: "phrase", widget: "string" }
+              - { label: "Photo", name: "photo", widget: "image", required: false }
 
-  - name: "temoignages"
-    label: "Témoignages"
-    file: "data/temoignages.json"
-    fields:
-      - label: "Témoignages"
-        name: "temoignages"
-        widget: "list"
-        summary: "{{fields.nom}}"
+      - name: "temoignages"
+        label: "Témoignages"
+        file: "data/temoignages.json"
         fields:
-          - { label: "Citation", name: "citation", widget: "text" }
-          - { label: "Nom", name: "nom", widget: "string" }
-          - { label: "Qualité", name: "qualite", widget: "string" }
+          - label: "Témoignages"
+            name: "temoignages"
+            widget: "list"
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: "Citation", name: "citation", widget: "text" }
+              - { label: "Nom", name: "nom", widget: "string" }
+              - { label: "Qualité", name: "qualite", widget: "string" }
