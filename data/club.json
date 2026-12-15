@@ -1,0 +1,24 @@
+{
+  "nom": "Lions Club Antananarivo Valiha",
+  "sigle": "LCAV",
+  "numero": "180000",
+  "district": "417",
+  "region": "3",
+  "zone": "34",
+  "pays": "Madagascar",
+  "creation": "11 février 2025",
+  "charte": "18 avril 2025",
+  "assemblee": "Assemblée générale le 2e samedi de chaque mois",
+  "devise": "We Serve",
+  "slogan": "Parce que chaque vibration compte, chaque action est une note d'espoir.",
+  "email": "lionsclub.valiha@gmail.com",
+  "mvola": "[Numéro MVola à confirmer]",
+  "tresorier": "[Nom du trésorier à confirmer]",
+  "agenda_url": "https://calendar.google.com/calendar/embed?src=[ID_DU_CALENDRIER]&ctz=Indian%2FAntananarivo",
+  "tally_url": "https://tally.so/embed/[ID_DU_FORMULAIRE]?hideTitle=1&transparentBackground=1",
+  "chiffres": [
+    { "valeur": "200", "libelle": "élèves de l'EPP Ambohibary parrainés à long terme, jusqu'à leur autonomie totale" },
+    { "valeur": "< 2 ans", "libelle": "de service, et de grandes choses accomplies avec le cœur et la résilience" },
+    { "valeur": "2e samedi", "libelle": "de chaque mois : notre assemblée générale" }
+  ]
+}

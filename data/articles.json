@@ -1,0 +1,25 @@
+{
+  "articles": [
+    {
+      "titre": "Noël 2026 : un jouet pour chaque élève de l'EPP Ambohibary",
+      "date": "2026-12-15",
+      "resume": "Le dimanche 27 décembre 2026, le LCAV offre un jouet à chacun des 200 élèves de l'EPP Ambohibary et un cadeau à leurs 8 enseignants. Chaque jouet offert, pour 40 000 Ar, compte.",
+      "image": "",
+      "alt": "[Texte alternatif de la photo à compléter]"
+    },
+    {
+      "titre": "Dons de livres à l'EPP Ambohibary",
+      "date": "2026-12-15",
+      "resume": "L'année dernière, le club a offert des livres aux élèves de l'EPP Ambohibary. [Date exacte, nombre de livres et détails à compléter.]",
+      "image": "",
+      "alt": "[Texte alternatif de la photo à compléter]"
+    },
+    {
+      "titre": "Un potager vertical à l'EPP Ambohibary",
+      "date": "2026-12-15",
+      "resume": "Cette année, le club a installé un potager vertical à l'EPP Ambohibary pour les élèves. [Date exacte et détails à compléter.]",
+      "image": "",
+      "alt": "[Texte alternatif de la photo à compléter]"
+    }
+  ]
+}
